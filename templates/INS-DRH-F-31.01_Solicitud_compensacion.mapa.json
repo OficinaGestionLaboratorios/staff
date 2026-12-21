@@ -1,0 +1,15 @@
+{
+  "formato": "INS-DRH-F-31.01",
+  "version": "01",
+  "archivo": "templates/INS-DRH-F-31.01_Solicitud_compensacion.xlsx",
+  "hoja": "xl/worksheets/sheet1.xml",
+  "textosEsperados": ["NOMBRE DEL TRABAJADOR", "DEPENDENCIA", "TOTAL DE HORAS A COMPENSAR"],
+  "celdas": {
+    "trabajador": "A9",
+    "idPersonal": "E9",
+    "dependencia": "F9",
+    "totalHoras": "G17"
+  },
+  "filasFechas": [11, 12, 13, 14, 15, 16],
+  "columnasFecha": { "fecha": "A", "horaInicio": "C", "horaFin": "E", "horas": "G" }
+}
