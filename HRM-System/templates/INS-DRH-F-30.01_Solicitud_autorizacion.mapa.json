@@ -1,0 +1,24 @@
+{
+  "formato": "INS-DRH-F-30.01",
+  "version": "01",
+  "archivo": "templates/INS-DRH-F-30.01_Solicitud_autorizacion.xlsx",
+  "hoja": "xl/worksheets/sheet1.xml",
+  "textosEsperados": ["NOMBRE DEL TRABAJADOR", "TRABAJO EN SOBRETIEMPO", "INDICAR LAS ACTIVIDADES", "AUTORIZACIÓN DEL JEFE DE SRYBS"],
+  "celdas": {
+    "trabajador": "A9",
+    "idPersonal": "E9",
+    "dependencia": "F9",
+    "marcaSobretiempo": "B11",
+    "marcaFeriado": "D11",
+    "marcaDescanso": "H11",
+    "actividades": "A19",
+    "justificacion": "A23",
+    "fechaFormato": "H33",
+    "autorizacion": "A38",
+    "autorizacionFecha": "H46",
+    "observaciones": "A52",
+    "totalHorasEfectivas": "H57"
+  },
+  "filasFechas": [13, 14, 15, 16, 17],
+  "columnasFecha": { "fecha": "A", "horaInicio": "C", "horaFin": "E", "horas": "G" }
+}
